@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Carrinho de Praia",
+    "slug": "carrinho-praia-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0066cc",
+      "resizeMode": "contain"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.carrinhodepraia.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0066cc"
+      },
+      "package": "com.carrinhodepraia.mobile",
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "apiUrl": "http://172.22.48.23/Proj_Carrinho_Praia/src/Controllers/actions.php"
+    },
+    "sdkVersion": "54.0.0",
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
